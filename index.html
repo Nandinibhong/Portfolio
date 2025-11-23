@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock title %}
+{% block body %}
+
+<div class="container">
+  <div class="p-5 mb-4 bg-light rounded-3">
+    <div class="container-fluid py-5">
+      <h1 class="display-5 fw-bold">Welcome to Nandini's Portfolio</h1>
+      <p class="col-md-8 fs-4">A fresher Software developer.</p>
+      
+      <!-- Carousel inside Jumbotron -->
+      <div id="musicCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#musicCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#musicCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#musicCarousel" data-bs-slide-to="2"></button>
+        </div>
+        
+        <div class="carousel-inner">
+          <!-- First Slide -->
+          <div class="carousel-item active">
+            <img src="https://i.pinimg.com/736x/d5/fd/af/d5fdafa9fa9e2484b3aa4d98adbffae3.jpg" 
+                 class="d-block w-50 h-50 mx-auto" alt="Computer image">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Software Developer</h5>
+              <p>A Developer with perfect and deep knowledge.</p>
+            </div>
+          </div>
+          
+          <!-- Second Slide -->
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/43/76/e1/4376e1d4cfa9c25c6fb3361a6a186d07.jpg" 
+                 class="d-block w-50 h-50 mx-auto" alt="Music Player">
+            <div class="carousel-caption d-none d-md-block bg-light rounded p-2">
+              <h5 class="text-black">Leadership & Communication Skills</h5>
+              <p class="text-black">"Student of the Year” — proving strong communication and leadership abilities.</p>
+            </div>
+          </div>
+          
+          <!-- Third Slide -->
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/1200x/8f/64/5d/8f645d0407ec29d50356e900cc0daed9.jpg" 
+                 class="d-block w-50 h-50 mx-auto" alt="Dark Mode">
+            <div class="carousel-caption d-none d-md-block bg-light rounded p-2">
+              <h5 class="text-black">Creative & Design Skills</h5>
+              <p class="text-black">Showcasing strong creativity and visual design skills.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#musicCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#musicCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+{% endblock body %}
